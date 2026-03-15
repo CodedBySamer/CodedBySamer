@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey, I'm Samer 👋
 
-<!--
-**CodedBySamer/CodedBySamer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering student from Algeria  
+🐍 Currently learning Python  
+🚀 Building towards freelancing  
+🎮 Gamer turned developer  
 
-Here are some ideas to get you started:
+## 🛠️ What I'm Learning
+- Python (fundamentals → projects)
+- Data Structures & Algorithms
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- 🔤 [Wordle Python](https://github.com/CodedBySamer/wordle_python) — Word guessing game built in Python
+
+## 📈 Goals
+- Master Python
+- Build a freelance portfolio
